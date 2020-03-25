@@ -57,6 +57,7 @@ cp -v WT.traineddata  $VIRTUAL_ENV/share/tessdata
 tesseract --list-langs
 ```
 
+### Validation
 
 The pages retained for validation are now recognized by Tesseract using the new model.
 
