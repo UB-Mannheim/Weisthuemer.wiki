@@ -1,12 +1,11 @@
-### Preparing the data for training
+### Preparation
 
 
-Five pages were transcribed per volume, so that a total of 35 transcribed pages are available. 
+This repository contains transcriptions of 35 pages in total, divided into five pages per volume.
 Four pages per volume are used for training, one page per volume is set aside for validation.
-In total 28 pages are used for training and 7 pages for validation.
 
 Clone Tesstrain into the directory where the training data is already stored.
-Alternatively the groundtruth files could be copied into the Tesstrain directory where tesstrain is already installed.
+Alternatively the ground truth files could be copied into the Tesstrain directory where tesstrain is already installed.
 
 Create a new subfolder in the "Files" folder with a name ending with "-ground-thruth".
 
@@ -19,13 +18,13 @@ $ mkdir $NAME$-ground-truth
 Cut out the individual lines from the PAGE XML files and save them in the new folder together with the corresponding text content.
 
 ```js
-$ for xml in *.xml; do echo $xml wird bearbeitet; python ~/ocrd_all/format-converters/page2img.py --text --out-dir $NAME-ground-truth --page-version 2019-07-15 $xml; done
+$ for xml in *.xml; do echo $xml in progress; python ~/ocrd_all/format-converters/page2img.py --text --out-dir $NAME-ground-truth --page-version 2019-07-15 $xml; done
 ```
 
 Insert ".gt." in the name of all text files.
 
 ```js
-$ cd Fibel-ground-truth 
+$ cd $NAME$-ground-truth 
 $ for txt in $(find * -name "*.txt"); do mv -v $txt ${txt/.txt/.gt.txt}; done
 ```
 
@@ -65,7 +64,7 @@ The pages retained for validation are now recognized by Tesseract using the new 
 tesseract -l $MODEL-NAME$ $FILE-NAME$ alto 
 ```
 
-Use dinglehopper to compare the OCR results of the new model with Groundtruth.
+Use dinglehopper to compare the OCR result of the new model with the ground truth.
 
 ```js
 dinglehopper $FILE-NAME$.gt.xml $FILE-NAME$.xml
