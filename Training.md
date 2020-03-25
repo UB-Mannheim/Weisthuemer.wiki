@@ -5,7 +5,6 @@ This repository contains transcriptions of 35 pages in total, divided into five 
 Four pages per volume are used for training, one page per volume is set aside for validation.
 
 Clone Tesstrain into the directory where the training data is already stored.
-Alternatively the ground truth files could be copied into the Tesstrain directory where tesstrain is already installed.
 
 Create a new subfolder in the "Files" folder with a name ending with "-ground-thruth".
 
