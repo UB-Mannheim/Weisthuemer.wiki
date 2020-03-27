@@ -1,18 +1,3 @@
-
-
-## Navigate this page:
-
-* Transcription
-* Training
-* Sources
-	* Volume 1
-	* Volume 2
-	* Volume 3
-	* Volume 4
-	* Volume 5
-	* Volume 6
-	* Volume 7
-
 ## About Weisthümer
 
 _Weisthümer_ is a collection of legal sources from rural regions in German-speaking Europe,
