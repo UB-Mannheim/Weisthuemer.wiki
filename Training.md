@@ -6,7 +6,7 @@ Four pages per volume are used for training, one page per volume is set aside fo
 
 Clone Tesstrain into the directory where the training data is already stored.
 
-Create a new subfolder in the "Files" folder with a name ending with "-ground-thruth".
+Create a new subfolder in the "Files" folder with a name ending with "-ground-truth".
 
 ```js
 $ git clone https://github.com/tesseract-ocr/tesstrain.git
